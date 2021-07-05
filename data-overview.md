@@ -11,10 +11,16 @@ Some relatives/users are only related to one part of the family, so we want to o
 We use Django's built-in functionality for users, password reset, etc
 
 ### Profiles: 
-Then we use profiles to associate them with their person in the tree, set which branch(es) they have access to, and add other metadata for how they connect into the tree
+Then we use profiles to associate them with their person in the tree, set which branch(es) they have access to, and add other metadata for how they connect into the tree. 
+
+This primary use case is setting up users for family members you know and trust, who are connected with a specific person in the tree. 
+
+There is also the concept of a guest user: you can set up a guest user with access to particular branches, but they won't be linked to a specific person in the tree, and they'll only have access to family tree data where the person is no longer alive. (As done with other genealogy websites, living people will just show a 'living' placeholder, etc). 
 
 ## 2) family tree
 ### Person records
+- We'll default to showing a person's given name(s) and last name, but if you'd like to use some other nickname you can 
+update "display_name" field. (We show that instead, if it's populated) 
 ### Family records
 
 ## 3) adding the good stuff
