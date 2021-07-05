@@ -1,5 +1,7 @@
 # Data overview
 
+
+
 ## 1) overall setup
 
 ### Branches: 
@@ -20,3 +22,4 @@ Then we use profiles to associate them with their person in the tree, set which 
 ### videos, video_person
 ### notes
 
+## Using the Django admin to add/edit records
