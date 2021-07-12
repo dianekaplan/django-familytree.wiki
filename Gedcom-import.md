@@ -27,7 +27,7 @@ Newly-imported person and family records will show "Reviewed = No"
 **Run scripts:**
 -  python3 mysite/manage.py populateLivingBool  (update people born within 100 years and no death info to living=true)
 -  python3 mysite/manage.py populateBirthYear   (additional birth year field helps comparison while we have dates and notes)
--  python3 mysite/manage.py populateDirectFamilyNumbers 17 (number each family, passing the number for the root family to start)
+-  python3 mysite/manage.py populateDirectFamilyNumbers 17 (number each family that doesn't already have one, passing the number for the root family to start)
 -  python3 mysite/manage.py populateUniqueIds  (populate unique IDs for each person record that doesn't already have one)
 
 **Populate unique IDs back onto ancestry.com:**
