@@ -1,10 +1,10 @@
 
-**Import the file: **
+**Import the file:**
 1. save your gedcom file into family-django/mysite/familytree/management/commands/gedcom_files
 2. run this terminal command (from the root directory): python3 mysite/manage.py importgedcom test_file.ged
 3. afterward, set values for family/person records to help with syncing: 
 
-**Review/clean up the records: **
+**Review/clean up the records:**
 Newly-imported person and family records will show "Reviewed = No"
 1) for new person records (reviewed=no), check/do the following: 
 - check that there isn't already a person for them (with missing gedcom_uuid)- delete if dupe, and make sure to fill gedcom_uuid in source/gedcom file before importing again
@@ -24,11 +24,11 @@ Newly-imported person and family records will show "Reviewed = No"
 - note: I've seen a few cases where gedcom file has wife & husband swapped and that interferes with matching
 (- update reviewed=yes when it's all set, so it can be included)
 
-**Run scripts: **
+**Run scripts:**
 -  python3 mysite/manage.py populateLivingBool  (update people born within 100 years and no death info to living=true)
 -  python3 mysite/manage.py populateBirthYear   (additional birth year field helps comparison while we have dates and notes)
 -  python3 mysite/manage.py populateDirectFamilyNumbers 17 (number each family, passing the number for the root family to start)
 -  python3 mysite/manage.py populateUniqueIds  (populate unique IDs for each person record that doesn't already have one)
 
-**Populate unique IDs back onto ancestry.com: **
+**Populate unique IDs back onto ancestry.com:**
 - using the output of the previous command, save each of those values into your source gedcom tree (on ancestry.com, it's an "Also known as" fact). That way subsequent imports recognize that record as matching the record in your tree, and no new record will be added. 
