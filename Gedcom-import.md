@@ -31,4 +31,4 @@ Newly-imported person and family records will show "Reviewed = No"
 -  python3 mysite/manage.py populateUniqueIds  (populate unique IDs for each person record that doesn't already have one)
 
 **Populate unique IDs back onto ancestry.com:**
-- using the output of the previous command, save each of those values into your source gedcom tree (on ancestry.com, it's an "Also known as" fact). That way subsequent imports recognize that record as matching the record in your tree, and no new record will be added. 
+- using the output of the previous command, for any new person records where we gave a unique ID, save that value to the corresponding person in your source gedcom tree (on ancestry.com, it's an "Also known as" fact). That way subsequent imports recognize that record as matching the record in your tree, and no new record will be added. 
