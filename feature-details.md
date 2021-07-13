@@ -1,3 +1,3 @@
 
-**User setup:**
-Because of the sensitive nature of family tree data, user/profile creation will be handled by the admin, to grant the correct access and set the right fields for the Profile (see data overview). When setting up a new user, you can sanity check that you've got the right values (particularly branch access, connection_notes, furthest_html) by viewing the website as that profile. If you're logged in as a superuser, you can view any page this way by tacking on the profile you want to see on the end of the url like so: ?show_profile=10
+## User setup:
+Because of the sensitive nature of family tree data, user/profile creation will be handled by the admin, to grant the correct access and set the right fields for the Profile (see data overview). When setting up a new user, you can sanity check that you've got the right values (particularly branch access, connection_notes, furthest_html) by viewing the website as that profile. If you're logged in as a superuser, you can view any page this way by tacking on the profile you want to see on the end of the url like so: `?show_profile=10`
