@@ -21,7 +21,8 @@ Using the output of that command, for any of those people that also exist (or wi
 ## After you import a fresh gedcom file:
 python3 mysite/manage.py populateLivingBool
 
-**Manually check imported records: **
+**Manually check imported records:**
+
 For new person: 
 - check that there isn't already a person for them (with missing gedcom_uuid)
 - if it's an orphan record, link it to its origin family
