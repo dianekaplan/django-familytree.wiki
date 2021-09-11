@@ -7,3 +7,4 @@ Set environment variables (local in .bash_profile, staging/prod in heroku):
 * SECRET_KEY
 * (everything in settings.py: ALLOWED_HOSTS, etc)
 
+look through for the various project-specific variables (media server, etc)
