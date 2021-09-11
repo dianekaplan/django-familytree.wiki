@@ -5,3 +5,5 @@ Set environment variables (local in .bash_profile, staging/prod in heroku):
 * ROOT_URL (temporary?)
 * SOURCE_DATABASE_PASSWORD
 * SECRET_KEY
+* (everything in settings.py: ALLOWED_HOSTS, etc)
+
