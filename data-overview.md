@@ -19,9 +19,9 @@ There is also the concept of a guest user: you can set up a guest user with acce
 
 ## 2) family tree
 ### Person records
-- We'll default to showing a person's given name(s) and last name, but if you'd like to use some other nickname you can 
+1.  We'll default to showing a person's given name(s) and last name, but if you'd like to use some other nickname you can 
 update "display_name" field. (We show that instead, if it's populated) 
-- A person record has a 'sex' field, this value is not user-facing anywhere. This field is used to find descendants in the outline view: 
+2. A person record has a 'sex' field, this value is not user-facing anywhere. This field is used to find descendants in the outline view: 
 * for a person with sex 'F', the code will find families with that person id in the wife (aka partner1) field
 * for a person with sex 'M', the code will find families with that person id in the husband (aka partner2) field
 * (a person with a different value won't show any descendant families on the outline page)
