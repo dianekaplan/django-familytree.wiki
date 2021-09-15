@@ -24,7 +24,7 @@ update "display_name" field. (We show that instead, if it's populated)
 2. A person record has a 'sex' field, this value is not user-facing anywhere. This field is used to find descendants in the outline view: 
 * for a person with sex 'F', the code will find families with that person id in the wife (aka partner1) field
 * for a person with sex 'M', the code will find families with that person id in the husband (aka partner2) field
-* (a person with a different value won't show any descendant families on the outline page)
+* a person with a different value won't show any descendant families on the outline page)
 I'll revisit this naming in a future version, but for now this is how the values map and what they do. 
 
 ### Family records
