@@ -21,7 +21,15 @@ There is also the concept of a guest user: you can set up a guest user with acce
 ### Person records
 - We'll default to showing a person's given name(s) and last name, but if you'd like to use some other nickname you can 
 update "display_name" field. (We show that instead, if it's populated) 
+- A person record has a 'sex' field, this value is not user-facing anywhere. This field is used to find descendants in the outline view: 
+- for a person with sex 'F', the code will find families with that person id in the wife (aka partner1) field
+- for a person with sex 'M', the code will find families with that person id in the husband (aka partner2) field
+- (a person with a different value won't show any descendant families on the outline page)
+I'll revisit this naming in a future version, but for now this is how the values map and what they do. 
+
 ### Family records
+- A family record has a 'wife' and a 'husband' field, this value is not user-facing anywhere. This field is used to link two spouses/parents to the family, the 'wife' person is displayed on the left and the 'husband' person is displayed on the right. In a future version I'll add support for a family with a different number of parents (1 or 3), but for now this is how the current fields are used. 
+
 
 ## 3) adding the good stuff
 ### images, image_person
