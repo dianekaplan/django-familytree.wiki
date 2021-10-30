@@ -1,4 +1,4 @@
-
+# First time
 **Import the file:**
 1. save your gedcom file into family-django/mysite/familytree/management/commands/gedcom_files
 2. run this terminal command (from the root directory): python3 mysite/manage.py importgedcom test_file.ged
@@ -32,3 +32,18 @@ Newly-imported person and family records will show "Reviewed = No"
 
 **Populate unique IDs back onto ancestry.com:**
 - using the output of the previous command, for any new person records where we gave a unique ID, save that value to the corresponding person in your source gedcom tree (on ancestry.com, it's an "Also known as" fact). That way subsequent imports recognize that record as matching the record in your tree, and no new record will be added. 
+
+# Subsequent times
+Update your data: 
+1. On your tree, populate family members if any new ones have been added: python3 mysite/manage.py populateDirectFamilyNumbers 17 (TODO, put starting family into a variable)
+2. populate unique ID for any people added since the last import: python3 mysite/manage.py populateUniqueIds
+3. In that output of updated people, for any of them who exist in your ancestry.com tree, save their value as an AKA fact
+
+Prep the import: 
+1. Export your tree from ancestry.com, and save gedcom file into the location specified above
+2. Do a local test run in case there are any issues (field values saved that are too long so we need to update to accommodate it, etc)
+3. make your gedcom file available in production (push code change or put it there a different way)
+
+Do the import: 
+1. Do the import in production: python3 mysite/manage.py importgedcom test_file.ged
+
