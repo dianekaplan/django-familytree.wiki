@@ -47,5 +47,5 @@ Prep the import:
 Do the import: 
 0. In django admin, make sure all People and Families are already marked as Reviewed (so the new ones will be clear after the import)
 1. Do the import in production: python3 mysite/manage.py importgedcom test_file.ged
-2. See 'Review/clean up the records' steps above
+2. See 'Review/clean up the records' steps above. If you find any people who already exist and just didn't have their AKA fact populated in the gedcom file, you'll want to add it and consider grabbing an updated export file at the end. 
 
