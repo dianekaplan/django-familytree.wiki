@@ -28,7 +28,7 @@ update "display_name" field. (We show that instead, if it's populated)
 I'll revisit this naming in a future version, but for now this is how the values map and what they do. 
 
 ### Family records
-- A family record has a 'wife' (aka partner1) and a 'husband' (aka partner2) field, this value is not user-facing anywhere. This field is used to link two spouses/parents to the family, the 'wife' person is displayed on the left and the 'husband' person is displayed on the right. In a future version I'll add support for a family with a different number of parents (1 or 3), but for now this is how the current fields are used. 
+- A family record has a 'wife' (aka partner1) and a 'husband' (aka partner2) field. This field is used to link two spouses/parents to the family, the 'wife' person is displayed on the left and the 'husband' person is displayed on the right. (But the 'wife' and 'husband' labels are not user-facing). In a future version I'll make it more flexible so a family isn't defined by two parents, but for now this is how the current fields are used. 
 
 ## 3) Outline View
 The 'Outline View' displays the families in an outline: starting with the 'first' families, then showing their children, the families made by those children, and so on. For all your earliest families, you'll set the Original Family field to 'Yes' in the admin page. 
