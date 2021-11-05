@@ -1,6 +1,7 @@
 # Data overview
 
-
+## 0) Using the Django admin to add/edit records
+You can use the django admin panel to directly add/edit/delete all the various records
 
 ## 1) overall setup
 
@@ -38,4 +39,3 @@ The 'Outline View' displays the families in an outline: starting with the 'first
 ### videos, video_person
 ### notes
 
-## Using the Django admin to add/edit records
