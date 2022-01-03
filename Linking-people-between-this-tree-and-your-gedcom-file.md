@@ -14,7 +14,7 @@ Populate direct_family_number for any direct families back, passing the id for y
 `python3 mysite/manage.py populateDirectFamilyNumbers 17`
 
 Populate unique IDs for person records (for anyone new): 
-`python3 manage.py populateUniqueIds`
+`python3 mysite/manage.py populateUniqueIds`
 
 Using the output of that command, for any of those people that also exist (or will be added) to your ancestry.com tree, populate an 'also known as' fact for them with that value
 
