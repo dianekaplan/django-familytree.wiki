@@ -36,7 +36,7 @@ Newly-imported person and family records will show "Reviewed = No"
 
 # Subsequent times
 Update your data: 
-1. On your tree, populate family members if any new ones have been added: python3 mysite/manage.py populateDirectFamilyNumbers 17 (TODO, put starting family into a variable)
+1. On your tree, populate family numbers if any new family records have been added: python3 mysite/manage.py populateDirectFamilyNumbers 17 (TODO, put starting family into a variable)
 2. populate unique ID for any people added since the last import: python3 mysite/manage.py populateUniqueIds
 3. In that output of updated people, for any of them who exist in your ancestry.com tree, save their value as an AKA fact
 
