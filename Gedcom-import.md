@@ -18,11 +18,9 @@ Newly-imported person and family records will show "Reviewed = No"
 (- update reviewed=yes when it's all set, so it can be included)
 
 2) for new family records (reviewed=no), check/do the following: 
-- set the family's branch(es)
 - check that there isn't already a family for those two spouses (delete if dupe)
-- check that it has two parent people (with placeholder for one if needed)
+- set the family's branch(es), and Original family value (probably 'no')
 - if marriage date note has a full date, put it into the marriage date field
-- note: I've seen a few cases where gedcom file has wife & husband swapped and that interferes with matching
 (- update reviewed=yes when it's all set, so it can be included)
 
 **Run scripts:**
@@ -48,7 +46,14 @@ Prep the import:
 Do the import: 
 0. In django admin, make sure all People and Families are already marked as Reviewed (so the new ones will be clear after the import)
 1. Do the import in production: python3 mysite/manage.py importgedcom test_file.ged
-2. See 'Review/clean up the records' steps above. 
-- If you find any people who already exist and just didn't have their AKA fact populated in the gedcom file, you'll want to add it and consider grabbing an updated export file at the end. 
-- If you import new people, you'll re-run the populateUniqueIds at the end, and save that to ancestry.com for next time
+2. If you imported new people: 
+- populate birth year for them: python3 mysite/manage.py populateBirthYear 
+- peoplepopulate living bool for them: python3 mysite/manage.py populateLivingBool
+3. Do the 'Review/clean up the records' steps above.
+4. If you imported new people: 
+- populate unique IDs for them: python3 mysite/manage.py populateUniqueIds 
+- save those values into their records in ancestry.com for next time 
+
+Note: If you find any people who already exist and just didn't have their AKA fact populated in the gedcom file, you'll want to add it and consider grabbing an updated export file at the end. 
+
 
