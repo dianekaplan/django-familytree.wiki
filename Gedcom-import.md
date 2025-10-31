@@ -9,13 +9,12 @@
 Newly-imported person and family records will show "Reviewed = No"
 1) for new person records (reviewed=no), check/do the following: 
 - check that there isn't already a person for them (with missing gedcom_uuid)- delete if dupe, and make sure to fill gedcom_uuid in source/gedcom file before importing again
+- check for middle/last names living in the first name field from ancestry.com, edit display name if desired, remove any ancestry.com placeholders for unknown last names (UNBEKANNT)
 - set the person's branch(es)
-- if it's an orphan record, link it to its origin family
-- check for middle/last names living in the first name field from ancestry.com
-- remove any ancestry.com placeholders for unknown last names (UNBEKANNT)
-- if birthdate note has a full date, put it into the birthdate field
-- For the records you keep, update necessary fields: branch values, hidden, show_on_landing_page, and living
-(- update reviewed=yes when it's all set, so it can be included)
+- Check Birthplace for any needed cleanup (those can be long on Ancestry)
+- fill in their origin family if known but not populated
+- update other fields like hidden, adopted, show on landing page, living
+- if/when record is all set, update reviewed=yes (will enable its display)
 
 2) for new family records (reviewed=no), check/do the following: 
 - check that there isn't already a family for those two spouses (delete if dupe)
