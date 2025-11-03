@@ -44,9 +44,9 @@ Newly-imported person and family records will show "Reviewed = No"
 - update reviewed=yes when the record is all set, so it can be included
 
 3) Then run scripts (to set values for family/person records to help with syncing):
-python3 mysite/manage.py populateLivingBool (update people born within 100 years and no death info to living=true)
-python3 mysite/manage.py populateBirthYear (additional birth year field helps comparison while we have dates and notes)
-python3 mysite/manage.py populateDirectFamilyNumbers 17 (number each family that doesn't already have one, passing the number for the root family to start) 
-python3 mysite/manage.py populateUniqueIds (populate unique IDs for each person record that doesn't already have one)
+- python3 mysite/manage.py populateLivingBool (update people born within 100 years and no death info to living=true)
+- python3 mysite/manage.py populateBirthYear (additional birth year field helps comparison while we have dates and notes)
+- python3 mysite/manage.py populateDirectFamilyNumbers 17 (number each family that doesn't already have one, passing the number for the root family to start) 
+- python3 mysite/manage.py populateUniqueIds (populate unique IDs for each person record that doesn't already have one)
 
 4) For any people given unique IDs in the script above (listed in the output), save that value as an AKA fact in ancestry.com (so they'll be recognized as existing during the next import)
