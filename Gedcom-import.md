@@ -41,7 +41,7 @@ Do the import:
 Note: If you find any people who already exist and just didn't have their AKA fact populated in the gedcom file, you'll want to add it and consider grabbing an updated export file at the end. 
 
 
-**Review/clean up the records:**
+# **Review/clean up the records:**
 Newly-imported person and family records will show "Reviewed = No"
 1) for new person records (reviewed=no), check/do the following: 
 - check that there isn't already a person for them (with missing gedcom_uuid)- delete if dupe, and make sure to fill gedcom_uuid in source/gedcom file before importing again
