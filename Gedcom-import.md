@@ -4,7 +4,7 @@
 1. save your gedcom file into family-django/mysite/familytree/management/commands/gedcom_files
 2. run this terminal command (from the root directory): python3 mysite/manage.py importgedcom demo.ged
 3. afterward, set values for family/person records to help with syncing: 
-4. Do 'Review/clean up records' steps below
+4. **Do 'Review/clean up the records' steps below**
 
 
 **Run scripts:**
@@ -31,7 +31,7 @@ Do the import:
 
 0. In django admin, make sure all People and Families are already marked as Reviewed (so the new ones will be clear after the import)
 1. Do the import in production: python3 mysite/manage.py importgedcom test_file.ged
-2. Do the 'Review/clean up the records' steps below.
+2. **Do the 'Review/clean up the records' steps below**
 3. If you imported new people: 
 - populate birth year for them: python3 mysite/manage.py populateBirthYear 
 - populate living bool for them: python3 mysite/manage.py populateLivingBool
