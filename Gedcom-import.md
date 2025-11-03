@@ -49,7 +49,7 @@ Newly-imported person and family records will show "Reviewed = No"
 - set the person's branch(es)
 - Check Birthplace for any needed cleanup (those can be long on Ancestry)
 - fill in their origin family if known but not populated
-- update other fields like hidden, adopted, show on landing page, living
+- update other fields like hidden, adopted, show on landing page, living bool (though that will also be checked/updated by script afterward)
 - if/when record is all set, update reviewed=yes (will enable its display)
 
 2) for new family records (reviewed=no), check/do the following: 
