@@ -45,11 +45,10 @@ Prep the import:
 Do the import: 
 0. In django admin, make sure all People and Families are already marked as Reviewed (so the new ones will be clear after the import)
 1. Do the import in production: python3 mysite/manage.py importgedcom test_file.ged
-2. If you imported new people: 
+2. Do the 'Review/clean up the records' steps above.
+3. If you imported new people: 
 - populate birth year for them: python3 mysite/manage.py populateBirthYear 
-- peoplepopulate living bool for them: python3 mysite/manage.py populateLivingBool
-3. Do the 'Review/clean up the records' steps above.
-4. If you imported new people: 
+- populate living bool for them: python3 mysite/manage.py populateLivingBool
 - populate unique IDs for them: python3 mysite/manage.py populateUniqueIds 
 - save those values into their records in ancestry.com for next time 
 
