@@ -56,5 +56,5 @@ Newly-imported person and family records will show "Reviewed = No"
 - check that there isn't already a family for those two spouses (delete if dupe)
 - set the family's branch(es), and Original family value (probably 'no')
 - if marriage date note has a full date, put it into the marriage date field
-(- update reviewed=yes when it's all set, so it can be included)
+- update reviewed=yes when the record is all set, so it can be included
 
