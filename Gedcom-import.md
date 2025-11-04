@@ -1,4 +1,4 @@
-# First time
+## First time
 **Import the file:**
 
 0. If using ancestry.com, go to 'Tree Settings', and check the field "Your home person in this tree" to make sure this is set to someone at the center of where the two main family groups join. (If the 'home person' is set to an outlier, the following scripts can have trouble reaching everybody). 
@@ -7,7 +7,7 @@
 3. **Do 'Review/clean up the records' steps below**
 
 
-# Subsequent times
+## Subsequent times
 Update your data: 
 On your tree, make sure any new/changed records have the values they need: `python3 mysite/manage.py populateImportantValues`
 Check output for any follow ups needed, the most important: for people who got a unique ID value set (and who also exist in your ancestry.com tree), save that value for them as an 'Also Known As' fact in ancestry.com
@@ -26,7 +26,7 @@ Do the import:
 Note: If you find any people who already exist and just didn't have their AKA fact populated in the gedcom file, you'll want to add it and consider grabbing an updated export file at the end. 
 
 
-# **Review/clean up the records:**
+## **Review/clean up the records:**
 Newly-imported person and family records will show "Reviewed = No"
 1) for new person records (reviewed=no), check/do the following: 
 - check that there isn't already a person for them (with missing gedcom_uuid)- delete if dupe, and make sure to fill gedcom_uuid in source/gedcom file before importing again
@@ -46,3 +46,7 @@ Newly-imported person and family records will show "Reviewed = No"
 3) Then run scripts (to set values for family/person records to help with syncing):
 `python3 mysite/manage.py populateImportantValues`
 For any people given unique IDs in the script above (listed in the output), save that value as an "Also known as" fact in ancestry.com. That way, subsequent import files will include it, so no new/duplicate record will be added for the person. 
+
+
+## **Options/notes:**
+1. You may have people in your ancestry.com tree that you **don't** want to import into this tree, for example: more far-flung relatives, additional spouses, or one parent of an ancestor where you don't have the other parent (on this tree we structure families by parentage, so we'd need a blank placeholder for a missing person). For people in the GEDCOM file you want to skip, add their first and last names into the existing person_skip_list.txt file, as they appear in the GEDCOM file. 
