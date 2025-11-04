@@ -2,21 +2,20 @@
 **Import the file:**
 
 0. If using ancestry.com, go to 'Tree Settings', and check the field "Your home person in this tree" to make sure this is set to someone at the center of where the two main family groups join. (If the 'home person' is set to an outlier, the following scripts can have trouble reaching everybody). 
-1. save your gedcom file into family-django/mysite/familytree/management/commands/gedcom_files
+1. save your GEDCOM file into family-django/mysite/familytree/management/commands/gedcom_files
 2. run this terminal command (from the root directory): python3 mysite/manage.py importgedcom demo.ged
 3. **Do 'Review/clean up the records' steps below**
 
 
 # Subsequent times
 Update your data: 
-1. On your tree, populate family numbers if any new family records have been added: python3 mysite/manage.py populateDirectFamilyNumbers 
-2. populate unique ID for any people added since the last import: python3 mysite/manage.py populateUniqueIds
-3. In that output of updated people, for any of them who exist in your ancestry.com tree, save their value as an AKA fact
+On your tree, make sure any new/changed records have the values they need: `python3 mysite/manage.py populateImportantValues`
+Check output for any follow ups needed, the most important: for people who got a unique ID value set (and who also exist in your ancestry.com tree), save that value for them as an 'Also Known As' fact in ancestry.com
 
 Prep the import: 
-1. Export your tree from ancestry.com, and save gedcom file into the location specified above
+1. Export your tree from ancestry.com, and save GEDCOM file into the location specified above
 2. Do a local test run in case there are any issues (field values saved that are too long so we need to update to accommodate it, etc)
-3. make your gedcom file available in production (push code change or put it there a different way)
+3. make your GEDCOM file available in production (push code change or put it there a different way)
 
 Do the import: 
 
@@ -36,7 +35,7 @@ Newly-imported person and family records will show "Reviewed = No"
 - Check Birthplace for any needed cleanup (those can be long on Ancestry)
 - fill in their origin family if known but not populated
 - update other fields like hidden, adopted, show on landing page, living bool (though that will also be checked/updated by script afterward)
-- if/when record is all set, update reviewed=yes (will enable its display)
+- if/when record is all set, update reviewed=yes (to enable its display)
 
 2) for new family records (reviewed=no), check/do the following: 
 - check that there isn't already a family for those two spouses (delete if dupe)
@@ -46,5 +45,4 @@ Newly-imported person and family records will show "Reviewed = No"
 
 3) Then run scripts (to set values for family/person records to help with syncing):
 `python3 mysite/manage.py populateImportantValues`
-
-4) For any people given unique IDs in the script above (listed in the output), save that value as an "Also known as" fact in ancestry.com. That way, subsequent import files will include it, so no new/duplicate record will be added for the person. 
+For any people given unique IDs in the script above (listed in the output), save that value as an "Also known as" fact in ancestry.com. That way, subsequent import files will include it, so no new/duplicate record will be added for the person. 
