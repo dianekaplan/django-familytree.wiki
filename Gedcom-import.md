@@ -49,4 +49,4 @@ Newly-imported person and family records will show "Reviewed = No"
 - python3 mysite/manage.py populateDirectFamilyNumbers 17 (number each family that doesn't already have one, passing the number for the root family to start) 
 - python3 mysite/manage.py populateUniqueIds (populate unique IDs for each person record that doesn't already have one)
 
-4) For any people given unique IDs in the script above (listed in the output), save that value as an AKA fact in ancestry.com (so they'll be recognized as existing during the next import)
+4) For any people given unique IDs in the script above (listed in the output), save that value as an "Also known as" fact in ancestry.com. That way, subsequent import files will include it, so no new/duplicate record will be added for the person. 
