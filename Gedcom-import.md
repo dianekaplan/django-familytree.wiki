@@ -8,7 +8,7 @@
 
 # Subsequent times
 Update your data: 
-1. On your tree, populate family numbers if any new family records have been added: python3 mysite/manage.py populateDirectFamilyNumbers 17 (TODO, put starting family into a variable)
+1. On your tree, populate family numbers if any new family records have been added: python3 mysite/manage.py populateDirectFamilyNumbers 
 2. populate unique ID for any people added since the last import: python3 mysite/manage.py populateUniqueIds
 3. In that output of updated people, for any of them who exist in your ancestry.com tree, save their value as an AKA fact
 
@@ -46,7 +46,7 @@ Newly-imported person and family records will show "Reviewed = No"
 3) Then run scripts (to set values for family/person records to help with syncing):
 - python3 mysite/manage.py populateLivingBool (update people born within 100 years and no death info to living=true)
 - python3 mysite/manage.py populateBirthYear (additional birth year field helps comparison while we have dates and notes)
-- python3 mysite/manage.py populateDirectFamilyNumbers 17 (number each family that doesn't already have one, passing the number for the root family to start) 
+- python3 mysite/manage.py populateDirectFamilyNumbers (number each family that doesn't already have one) 
 - python3 mysite/manage.py populateUniqueIds (populate unique IDs for each person record that doesn't already have one)
 
 4) For any people given unique IDs in the script above (listed in the output), save that value as an "Also known as" fact in ancestry.com. That way, subsequent import files will include it, so no new/duplicate record will be added for the person. 
