@@ -49,4 +49,4 @@ For any people given unique IDs in the script above (listed in the output), save
 
 
 ## **Options/notes:**
-1. You may have people in your ancestry.com tree that you **don't** want to import into this tree, for example: more far-flung relatives, additional spouses, or one parent of an ancestor where you don't have the other parent (on this tree we structure families by parentage, so we'd need a blank placeholder for a missing person). For people in the GEDCOM file you want to skip, add their first and last names into the existing person_skip_list.txt file, as they appear in the GEDCOM file. 
+1. You may have people in your ancestry.com tree that you **don't** want to import into this tree, for example: more far-flung relatives, additional spouses, or one parent of an ancestor where you don't have the other parent (on this tree we structure families by parentage, so we'd need a blank placeholder for a missing person). For people in the GEDCOM file you want to skip, add their first and last names into the existing `person_skip_list.txt` file, as they appear in the GEDCOM file. 
