@@ -13,6 +13,6 @@ In settings.py, set the various project-specific variables (media server, etc)
 * ADMIN_EMAIL_SEND_FROM: the 'from' email address to use in messages from the site (ex: forgot password flow)
 * ADMIN_EMAIL_ADDRESS: email address for the admin, to contact with questions/issues
 * DEFAULT_TIME_ZONE: default time zone to start with when creating new user profiles
-* ALLOWED_HOSTS: update this section to reflect your heroic app names
+* ALLOWED_HOSTS: update this section with any non-heroku host, custom domain, etc
 
 
