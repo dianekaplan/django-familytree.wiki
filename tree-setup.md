@@ -5,9 +5,11 @@ Most of the data will be organized by branch of the family. Your 'root family' w
 In Django Admin (Familytree/Branches), add your 4 branch surnames. 
 
 ## Person index page
-Under Search/People, you'll see people organized into the branch(es) they belong to.
+Under Search/People, people are organized into the branch(es) they belong to. In Django admin, update the people records for which branch(es) they're part of. 
 
 ## Family index page
-Under Search/Families, you'll see families organized into the branch(es) they belong to. I like to show a limited list on this page, to skip families that are far out, parents of folks who married in, etc. 
+Under Search/Families, you'll see families organized into the branch(es) they belong to. In Django admin, update the family records for which branch(es) they're part of. 
+
+I like to show a limited list on this page, to skip families that are far out, parents of folks who married in, etc. 
 - This page will only include family records with `Show on branch view` set to True. 
 - Also, fill in the `Branch seq` field to group generations together: give the earliest families the lowest number, so the oldest generations will get 1, their children's families will get 2, and so on.
