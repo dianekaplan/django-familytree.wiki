@@ -10,4 +10,5 @@ To share your tree with family members, you'll add users for them. So in additio
 * whether they can see birthdays (`limited`)
 * the user's timezone (used on the dashboard for today's birthdays and activity stream timestamps)
 
+The user records get created first, and then when you create the profile record you'll select the user by email
 
