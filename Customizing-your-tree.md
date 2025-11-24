@@ -1,3 +1,6 @@
+## Set your branches
+Under Search/People, you'll see people organized into the branch(es) they belong to.
+
 ## Person index page
 Under Search/People, you'll see people organized into the branch(es) they belong to.
 
