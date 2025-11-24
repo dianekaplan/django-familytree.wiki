@@ -2,7 +2,7 @@
 Most of the data will be organized by branch of the family. Your 'root family' will be the central family of origin that you're going back from, and you can make 4 branches based on the parents of that root family's parents: take their surnames (or maiden names for the grandmothers). In the demo site, these branches are: Fischer, Connor, Abrams, and Berg. 
 
 ## Set your branches
-In Django Admin, add your 4 branch surnames. 
+In Django Admin (Familytree/Branches), add your 4 branch surnames. 
 
 ## Person index page
 Under Search/People, you'll see people organized into the branch(es) they belong to.
