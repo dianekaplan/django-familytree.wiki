@@ -7,5 +7,6 @@ To share your tree with family members, you'll add users for them. So in additio
 * context display for how they relate to the 4 grandparents (`connection_notes`)
 * context display specifying their furthest ancestors on the tree (`furthest_html`)
 * whether they can see birthdays (`limited`)
+* the user's timezone (used on the dashboard for today's birthdays and activity stream timestamps)
 
 
