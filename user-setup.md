@@ -1,0 +1,11 @@
+# Context
+To share your tree with family members, you'll add users for them. So in addition to the person's person record already in the tree, you'll create: 
+1. a user: to handle password reset flow and login tracking
+2. a profile: to specify their experience on the family tree website, things like: 
+* which branches the user can access
+* whether they can edit users (guest_user)
+* context display for how they relate to the 4 grandparents (connection_notes)
+* context display specifying their furthest ancestors on the tree (furthest_html)
+* whether they can see birthdays (limited)
+
+
