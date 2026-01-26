@@ -2,7 +2,7 @@
 **Import the file:**
 
 0. If using ancestry.com, go to 'Tree Settings', and check the field "Your home person in this tree" to make sure this is set to someone at the center of where the two main family groups join. (If the 'home person' is set to an outlier, the following scripts can have trouble reaching everybody). 
-1. save your GEDCOM file into family-django/mysite/familytree/management/commands/gedcom_files
+1. save your GEDCOM file into family-django/familytree/management/commands/gedcom_files
 2. run this terminal command (from the root directory): python3 mysite/manage.py importgedcom demo.ged
 3. **Do 'Review/clean up the records' steps below**
 
@@ -20,7 +20,7 @@ Prep the import:
 Do the import: 
 
 0. In django admin, make sure all People and Families are already marked as Reviewed (so the new ones will be clear after the import)
-1. Do the import in production: python3 mysite/manage.py importgedcom test_file.ged
+1. Do the import in production: python3 manage.py importgedcom test_file.ged
 2. **Do the 'Review/clean up the records' steps below**
 
 Note: If you find any people who already exist and just didn't have their AKA fact populated in the gedcom file, you'll want to add it and consider grabbing an updated export file at the end. 
